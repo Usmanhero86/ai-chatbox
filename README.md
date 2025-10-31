@@ -1,16 +1,18 @@
-# codekamp
+# Flutter AI Chat with Moderation
 
-A new Flutter project.
+A Flutter application that provides AI-powered chat with built-in content moderation.
 
-## Getting Started
+## Features
 
-This project is a starting point for a Flutter application.
+- 🤖 AI-powered conversations using OpenAI API
+- 🛡️ Input and output content moderation
+- 🎨 Beautiful Flutter UI with chat bubbles
+- ⚡ Real-time messaging
+- 🔒 Safe content filtering
 
-A few resources to get you started if this is your first Flutter project:
+## Setup Instructions
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+1. **Clone the repository**
+   ```bash
+   git clone https://github.com/Usmanhero86/flutter-ai-chat.git
+   cd flutter-ai-chat
